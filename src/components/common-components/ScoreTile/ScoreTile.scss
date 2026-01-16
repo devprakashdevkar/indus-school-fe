@@ -1,0 +1,48 @@
+.learning-pathway-score-tile {
+  background-color: #fff7ed;
+  border-radius: 4px;
+  padding: 12px;
+  min-width: 150px;
+}
+
+.learning-pathway-score-tile__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2e2e2e;
+  margin-bottom: 8px;
+}
+
+.learning-pathway-score-tile__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.learning-pathway-score-tile__tasks,
+.learning-pathway-score-tile__score {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.learning-pathway-score-tile__tasks-label,
+.learning-pathway-score-tile__score-label {
+  font-size: 12px;
+  color: #565656;
+}
+
+.learning-pathway-score-tile__tasks-value,
+.learning-pathway-score-tile__score-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2e2e2e;
+}
+
+.learning-pathway-score-tile__percentage {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e40af;
+  text-align: center;
+  margin-top: 4px;
+}
+

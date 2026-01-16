@@ -1,0 +1,36 @@
+.learning-pathway-feedback-box {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.learning-pathway-feedback-box__label {
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  min-width: 150px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.learning-pathway-feedback-box__label--descriptive {
+  background-color: #1e40af;
+}
+
+.learning-pathway-feedback-box__label--prescriptive {
+  background-color: #3b82f6;
+}
+
+.learning-pathway-feedback-box__content {
+  flex: 1;
+  padding: 12px 16px;
+  background-color: #fff7ed;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #2e2e2e;
+  line-height: 1.5;
+}
+

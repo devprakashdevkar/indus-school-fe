@@ -1,0 +1,87 @@
+.learning-pathway-subject-detail {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.learning-pathway-subject-detail__header {
+  margin-bottom: 32px;
+}
+
+.learning-pathway-subject-detail__title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2e2e2e;
+  margin: 0 0 16px 0;
+}
+
+.learning-pathway-subject-detail__buttons-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.learning-pathway-subject-detail__back-button,
+.learning-pathway-subject-detail__subject-button {
+  flex-shrink: 0;
+}
+
+.learning-pathway-subject-detail__content {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.learning-pathway-subject-detail__left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.learning-pathway-subject-detail__right {
+  width: 350px;
+  flex-shrink: 0;
+}
+
+.learning-pathway-subject-detail__scores-card,
+.learning-pathway-subject-detail__feedback-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.learning-pathway-subject-detail__section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2e2e2e;
+  margin: 0 0 16px 0;
+}
+
+.learning-pathway-subject-detail__scores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.learning-pathway-subject-detail__loading,
+.learning-pathway-subject-detail__error {
+  text-align: center;
+  padding: 48px;
+  font-size: 16px;
+  color: #565656;
+}
+
+@media (max-width: 768px) {
+  .learning-pathway-subject-detail__content {
+    flex-direction: column;
+  }
+
+  .learning-pathway-subject-detail__right {
+    width: 100%;
+  }
+
+  .learning-pathway-subject-detail__scores-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
